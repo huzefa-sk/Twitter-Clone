@@ -1,0 +1,82 @@
+/* nav item */
+.nav-li-item {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+    /* gap-2 */
+    width: 100%;
+    font-weight: 700;
+    /* font-bold */
+    font-size: 1.125rem;
+    /* text-lg */
+    border-radius: 1.5rem;
+    /* rounded-4xl */
+    padding: 0.5rem 2rem;
+    /* pt-2 pb-2 pl-8 pr-8 */
+    cursor: pointer;
+    transition: all 0.3s ease-out;
+}
+
+/* hover only on lg */
+@media (min-width: 1024px) {
+    .nav-li-item:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+}
+
+/* max-lg overrides */
+@media (max-width: 1024px) {
+    .nav-li-item {
+        padding-left: 0;
+        padding-right: 0;
+        width: auto;
+    }
+}
+
+/* transition helper */
+.col-trans {
+    transition: all 0.3s ease-out;
+}
+
+/* scrollbar (visible minimal) */
+.scrollbar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.scrollbar::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 9999px;
+}
+
+.scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+/* scrollbar hide (all sizes) */
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    /* IE, Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+/* scrollbar hide only on md and below */
+@media (max-width: 768px) {
+    .scrollbar-hide-md {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .scrollbar-hide-md::-webkit-scrollbar {
+        display: none;
+    }
+}
